@@ -1,6 +1,6 @@
 # Towel on the Sunbed — Bài giải TryHackMe
 
-**Ngôn ngữ / Language:** [🇬🇧 English](README.md) | **🇻🇳 Tiếng Việt** | [⬅ Quay lại danh sách](../README.md)
+**Ngôn ngữ / Language:** [🇬🇧 English](README.md) | **🇻🇳 Tiếng Việt** | [⬅ Quay lại danh sách](../../README.md)
 
 ---
 

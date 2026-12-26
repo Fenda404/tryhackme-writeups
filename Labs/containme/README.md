@@ -1,6 +1,6 @@
 # ContainMe — TryHackMe Lab Study Notes
 
-**Language / Ngôn ngữ:** **🇬🇧 English** | [🇻🇳 Tiếng Việt](README.vi.md) | [⬅ Back to Index](../README.md)
+**Language / Ngôn ngữ:** **🇬🇧 English** | [🇻🇳 Tiếng Việt](README.vi.md) | [⬅ Back to Index](../../README.md)
 
 ---
 

@@ -1,18 +1,26 @@
-# TryHackMe Lab Write-ups (English / Tiếng Việt)
+# TryHackMe Write-ups & Cybersecurity Notes (English / Tiếng Việt)
 
-> Educational cybersecurity lab notes and bilingual (**English** & **Vietnamese**) walkthroughs documenting TryHackMe practice rooms, vulnerability analysis, and defensive remediation takeaways.
+> Educational cybersecurity lab write-ups and study lessons organized into **`Labs/`** and **`Lessons/`**.
 >
-> *Tổng hợp bài ghi chép và hướng dẫn giải lab TryHackMe song ngữ **Anh – Việt** phục vụ mục đích học tập an toàn thông tin, phân tích lỗ hổng và biện pháp khắc phục.*
+> *Tổng hợp bài giải lab TryHackMe song ngữ **Anh – Việt** và bài học an ninh mạng, chia gọn thành 2 thư mục **`Labs/`** và **`Lessons/`**.*
 
 ---
 
-## Write-ups Index / Danh sách bài viết
+## 🧪 Labs (TryHackMe Write-ups)
 
 | # | Room / Lab | Key Topics / Chủ đề chính | English | Tiếng Việt |
 |:-:|:---|:---|:---:|:---:|
-| 1 | **Beach Bar** | Service Enumeration, Source Code Inspection, Unsafe YAML Deserialization, Process Monitoring | [English](beach-bar/README.md) | [Tiếng Việt](beach-bar/README.vi.md) |
-| 2 | **Towel on the Sunbed** | Web Enumeration, Rate Limiting (`HTTP 429`), Race Condition (Concurrent Request Batching) | [English](towel-on-the-sunbed/README.md) | [Tiếng Việt](towel-on-the-sunbed/README.vi.md) |
-| 3 | **ContainMe** | Virtual Host Discovery, Input Validation Flaw, SUID Binary Review, Internal Lateral Movement, MySQL Enumeration | [English](containme/README.md) | [Tiếng Việt](containme/README.vi.md) |
+| 1 | **Beach Bar** | Service Enumeration, Source Code Inspection, Unsafe YAML Deserialization, Process Monitoring | [English](Labs/beach-bar/README.md) | [Tiếng Việt](Labs/beach-bar/README.vi.md) |
+| 2 | **Towel on the Sunbed** | Web Enumeration, Rate Limiting (`HTTP 429`), Race Condition (Concurrent Request Batching) | [English](Labs/towel-on-the-sunbed/README.md) | [Tiếng Việt](Labs/towel-on-the-sunbed/README.vi.md) |
+| 3 | **ContainMe** | Virtual Host Discovery, Input Validation Flaw, SUID Binary Review, Internal Lateral Movement, MySQL Enumeration | [English](Labs/containme/README.md) | [Tiếng Việt](Labs/containme/README.vi.md) |
+
+---
+
+## 📚 Lessons (Kiến thức & Lý thuyết)
+
+| # | Lesson / Bài học | Key Topics / Nội dung chính | Link |
+|:-:|:---|:---|:---:|
+| 1 | **Penetration Testing Frameworks** | OSSTMM, OWASP WSTG, NIST SP 800-115, PTES, ISSAF | [Đọc bài](Lessons/penetration-testing-frameworks/README.md) |
 
 ---
 

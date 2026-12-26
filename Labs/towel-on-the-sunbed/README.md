@@ -1,6 +1,6 @@
 # Towel on the Sunbed — TryHackMe Write-up
 
-**Language / Ngôn ngữ:** **🇬🇧 English** | [🇻🇳 Tiếng Việt](README.vi.md) | [⬅ Back to Index](../README.md)
+**Language / Ngôn ngữ:** **🇬🇧 English** | [🇻🇳 Tiếng Việt](README.vi.md) | [⬅ Back to Index](../../README.md)
 
 ---
 
