@@ -1,10 +1,10 @@
 # SQ1: The Unwinnable Game — Write-up
 
-<div class="box-quote">
-Một bài lab CTF toàn diện kết hợp giữa các lỗ hổng: <mark class="hl-yellow">Cryptographic Signature Bypass (HMAC)</mark>, <mark class="hl-orange">Command Injection</mark>, <mark class="hl-blue">Lateral Movement</mark> và <mark class="hl-pink">Privilege Escalation (Cronjob / Misconfigured Maintenance Script)</mark>.
-</div>
+**Ngôn ngữ / Language:** **🇻🇳 Tiếng Việt** | [⬅ Danh sách Labs](../README.md) | [🏠 Trang chủ](../../README.md)
 
-<hr class="fancy-hr">
+> Một bài lab CTF toàn diện kết hợp giữa các lỗ hổng: **Cryptographic Signature Bypass (HMAC)**, **Command Injection**, **Lateral Movement** và **Privilege Escalation (Cronjob / Misconfigured Maintenance Script)**.
+
+---
 
 ## 1. Tổng quan (Overview)
 - **Mục tiêu:** Khai thác ứng dụng web, vượt qua cơ chế xác thực chữ ký số, chiếm quyền thực thi lệnh trên hệ thống, di chuyển ngang (lateral movement) và leo thang đặc quyền lên root để lấy các cờ (flags).
@@ -36,7 +36,7 @@ Trong đó $H(M)$ sử dụng thuật toán băm SHA-256.
 ![Screenshot 5](assets/img-05-pasted-image-20261227225319.png)
 ![Screenshot 6](assets/img-06-pasted-image-20261227225531.png)
 
-> <span class="badge-ok">Thành công</span>: Gửi request giả mạo điểm số thành công và thu thập được **Flag đầu tiên**.
+> ✅ **Thành công**: Gửi request giả mạo điểm số thành công và thu thập được **Flag đầu tiên**.
 
 ---
 
@@ -60,7 +60,7 @@ Thực thi lệnh thành công, tiến hành dựng netcat listener và bắn re
 ![Screenshot 10](assets/img-10-pasted-image-20261227234756.png)
 ![Screenshot 11](assets/img-11-pasted-image-20261227234818.png)
 
-> <span class="badge-ok">Thành công</span>: Đã bắt được reverse shell đầu tiên trên hệ thống.
+> ✅ **Thành công**: Đã bắt được reverse shell đầu tiên trên hệ thống.
 
 ![Screenshot 12](assets/img-12-pasted-image-20261227235023.png)
 
@@ -79,7 +79,7 @@ Kiểm tra nội dung script, ta tìm thấy mật khẩu của user `operator` 
 ![Screenshot 14](assets/img-14-pasted-image-20261228001927.png)
 ![Screenshot 15](assets/img-15-pasted-image-20261228002125.png)
 
-> <span class="badge-ok">Thành công</span>: Chuyển đổi thành công sang user `operator` và lấy được `operator.txt` flag.
+> ✅ **Thành công**: Chuyển đổi thành công sang user `operator` và lấy được `operator.txt` flag.
 
 ---
 
@@ -96,7 +96,7 @@ Tạo một bash script chứa lệnh reverse shell hoặc netcat binding để 
 ![Screenshot 17](assets/img-17-pasted-image-20261228003308.png)
 ![Screenshot 18](assets/img-18-pasted-image-20261228003335.png)
 
-> <span class="badge-ok">Rooted</span>: Nhận được kết nối reverse shell với quyền `root` tuyệt đối, thu thập flag cuối cùng hoàn tất bài lab!
+> ✅ **Rooted**: Nhận được kết nối reverse shell với quyền `root` tuyệt đối, thu thập flag cuối cùng hoàn tất bài lab!
 
 ---
 
